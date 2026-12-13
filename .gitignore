@@ -1,0 +1,11 @@
+.env
+.env.*
+.aws/
+*.tfvars
+*.tfstate*
+.terraform/
+.venv/
+__pycache__/
+artifacts/
+*.pkl
+*.joblib
